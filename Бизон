@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bison Online School — пробный урок</title>
+  <meta name="description" content="Онлайн-занятия английского для детей 6–16 лет. Игровой формат, малые группы, пробный урок." />
+  <style>
+    :root{--max:960px;--accent:#1e6fb8;--accent2:#e07a2b}
+    *{box-sizing:border-box} body{font-family:Inter,Segoe UI,Arial;line-height:1.45;margin:0;color:#222}
+    .wrap{max-width:var(--max);margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+    .logo{font-weight:700;display:flex;gap:10px;align-items:center}
+    .logo .circle{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+    nav a.button{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none}
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:18px}
+    .hero .left{flex:1;min-width:260px}
+    .hero h1{margin:0 0 8px;font-size:28px}
+    .hero p{margin:0 0 16px;color:#444}
+    .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:#fafafa;padding:18px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.04)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+    .feature{padding:12px;border-radius:10px;background:#fff;border:1px solid #f0f0f0}
+    section{margin-top:24px}
+    footer{margin-top:28px;padding:12px 0;color:#666;font-size:14px}
+    @media(max-width:640px){.hero{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <span class="circle" aria-hidden="true"></span>
+        <div>
+          <div style="font-size:14px;color:#666">Bison Online School</div>
+          <div style="font-weight:700">Английский для детей</div>
+        </div>
+      </div>
+      <nav>
+        <a class="button" href="YOUR_TELEGRAM_LINK" target="_blank" rel="noopener">Написать в Telegram</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="left">
+          <h1>Bison Online School — английский для детей</h1>
+          <p>Игровые занятия, группы до 6 человек. Пробный урок 30 минут — чтобы понять уровень и посмотреть формат.</p>
+          <div class="cta">
+            <a class="button" href="YOUR_TELEGRAM_LINK" target="_blank" rel="noopener">Записаться в Telegram</a>
+            <a class="button" href="#form" style="background:var(--accent2)">Записаться на пробный</a>
+          </div>
+          <div class="features" style="margin-top:14px">
+            <div class="feature">
+              <strong>Короткие и ёмкие уроки</strong>
+              <div style="color:#666;font-size:14px">30–40 минут, внимание ребёнка — в приоритете.</div>
+            </div>
+            <div class="feature">
+              <strong>Игровой формат</strong>
+              <div style="color:#666;font-size:14px">Игры, песни, задания — ребёнок участвует.</div>
+            </div>
+            <div class="feature">
+              <strong>Малые группы</strong>
+              <div style="color:#666;font-size:14px">До 6 человек — каждому хватает внимания.</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="min-width:220px;max-width:320px">
+          <div class="card">
+            <div style="font-weight:700;margin-bottom:8px">Пробный урок</div>
+            <div style="font-size:20px">30 минут</div>
+            <div style="margin-top:8px;color:#666">Узнаем уровень и предложим группу.</div>
+            <div style="margin-top:12px">
+              <a class="button" href="#form" style="display:inline-block">Записаться — форма</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section>
+        <h2>Как проходят занятия</h2>
+        <p>Zoom, интерактивные слайды, домашние мини-задания. Формат ориентирован на разговорную практику и мотивацию.</p>
+      </section>
+
+      <section>
+        <h2>Расписание</h2>
+        <ul>
+          <li>Вторник — 10:00, 17:00</li>
+          <li>Четверг — 10:00, 17:00</li>
+        </ul>
+      </section>
+
+      <section id="form">
+        <h2>Запись на пробный урок</h2>
+        <p>Заполни форму — мы свяжемся и подтвердим время.</p>
+
+        <!-- ВСТАВЬТЕ СЮДА iframe от Google Forms (замени ссылку) -->
+        <div style="margin-top:12px;">
+          <!-- Пример: вставь сюда код вида <iframe src="https://docs.google.com/forms/d/e/FORM_ID/viewform?embedded=true" width="640" height="800" frameborder="0" marginheight="0" marginwidth="0">Загрузка…</iframe> -->
+          <div style="background:#fff;padding:14px;border-radius:8px;border:1px dashed #ddd;color:#999">
+            Вставьте iframe формы Google здесь: замените этот блок на свой iframe (GOOGLE_FORM_EMBED_URL).
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>Контакты: <a href="YOUR_TELEGRAM_LINK" target="_blank" rel="noopener">Telegram</a> · Email: info@bison.example</div>
+      <div style="margin-top:6px">© Bison Online School</div>
+    </footer>
+  </div>
+</body>
+</html>
